@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "dataset_name": "Success Metrics Dataset",
+    "total_records": 25000,
+    "description": "Application outcomes and success metrics correlated with resume features",
+    "last_updated": "2024-01-15",
+    "version": "1.0"
+  },
+  "sample_data": [
+    {
+      "id": "outcome_001",
+      "resume_id": "resume_001",
+      "applicant_profile": {
+        "industry": "Technology",
+        "experience_level": "Senior",
+        "education_level": "Bachelor",
+        "location": "San Francisco, CA"
+      },
+      "resume_metrics": {
+        "ats_score": 92,
+        "keyword_density": 0.025,
+        "quantified_achievements": 8,
+        "action_verbs_count": 15,
+        "word_count": 450,
+        "sections_present": 5,
+        "formatting_score": 88
+      },
+      "application_outcomes": [
+        {
+          "job_id": "job_001",
+          "company": "Google",
+          "position": "Senior Software Engineer",
+          "application_date": "2024-01-10",
+          "outcome": "hired",
+          "timeline": {
+            "application_submitted": "2024-01-10",
+            "initial_screening": "2024-01-15",
+            "phone_interview": "2024-01-22",
+            "technical_interview": "2024-01-29",
+            "final_interview": "2024-02-05",
+            "offer_received": "2024-02-08",
+            "offer_accepted": "2024-02-10"
+          },
+          "salary_offered": 165000,
+          "negotiation_rounds": 1
+        },
+        {
+          "job_id": "job_002",
+          "company": "Meta",
+          "position": "Software Engineer",
+          "application_date": "2024-01-12",
+          "outcome": "interview",
+          "timeline": {
+            "application_submitted": "2024-01-12",
+            "initial_screening": "2024-01-18",
+            "phone_interview": "2024-01-25",
+            "technical_interview": "2024-02-01",
+            "final_decision": "2024-02-05"
+          },
+          "rejection_reason": "Cultural fit"
+        },
+        {
+          "job_id": "job_003",
+          "company": "Amazon",
+          "position": "SDE II",
+          "application_date": "2024-01-08",
+          "outcome": "no_response",
+          "timeline": {
+            "application_submitted": "2024-01-08"
+          }
+        }
+      ],
+      "success_metrics": {
+        "total_applications": 15,
+        "responses_received": 8,
+        "interviews_conducted": 5,
+        "offers_received": 2,
+        "response_rate": 0.533,
+        "interview_rate": 0.333,
+        "offer_rate": 0.133,
+        "average_time_to_response": 6.2,
+        "average_time_to_interview": 12.8,
+        "average_time_to_offer": 28.5
+      }
+    },
+    {
+      "id": "outcome_002",
+      "resume_id": "resume_002",
+      "applicant_profile": {
+        "industry": "Marketing",
+        "experience_level": "Mid-Senior",
+        "education_level": "Master",
+        "location": "New York, NY"
+      },
+      "resume_metrics": {
+        "ats_score": 87,
+        "keyword_density": 0.022,
+        "quantified_achievements": 12,
+        "action_verbs_count": 18,
+        "word_count": 520,
+        "sections_present": 6,
+        "formatting_score": 85
+      },
+      "application_outcomes": [
+        {
+          "job_id": "job_004",
+          "company": "HubSpot",
+          "position": "Digital Marketing Manager",
+          "application_date": "2024-01-15",
+          "outcome": "hired",
+          "timeline": {
+            "application_submitted": "2024-01-15",
+            "initial_screening": "2024-01-20",
+            "first_interview": "2024-01-27",
+            "case_study": "2024-02-03",
+            "final_interview": "2024-02-10",
+            "offer_received": "2024-02-12"
+          },
+          "salary_offered": 95000,
+          "negotiation_rounds": 2
+        }
+      ],
+      "success_metrics": {
+        "total_applications": 12,
+        "responses_received": 6,
+        "interviews_conducted": 4,
+        "offers_received": 1,
+        "response_rate": 0.500,
+        "interview_rate": 0.333,
+        "offer_rate": 0.083,
+        "average_time_to_response": 5.8,
+        "average_time_to_interview": 11.2,
+        "average_time_to_offer": 28.0
+      }
+    }
+  ],
+  "correlation_analysis": {
+    "ats_score_vs_response_rate": {
+      "correlation_coefficient": 0.73,
+      "score_ranges": {
+        "90-100": {"avg_response_rate": 0.45, "sample_size": 2500},
+        "80-89": {"avg_response_rate": 0.32, "sample_size": 8000},
+        "70-79": {"avg_response_rate": 0.22, "sample_size": 9500},
+        "60-69": {"avg_response_rate": 0.15, "sample_size": 4000},
+        "Below_60": {"avg_response_rate": 0.08, "sample_size": 1000}
+      }
+    },
+    "keyword_density_vs_success": {
+      "correlation_coefficient": 0.68,
+      "optimal_range": "0.020-0.030",
+      "density_ranges": {
+        "0.030+": {"avg_response_rate": 0.38, "sample_size": 3000},
+        "0.020-0.030": {"avg_response_rate": 0.42, "sample_size": 12000},
+        "0.010-0.020": {"avg_response_rate": 0.28, "sample_size": 8000},
+        "Below_0.010": {"avg_response_rate": 0.15, "sample_size": 2000}
+      }
+    },
+    "quantified_achievements_impact": {
+      "correlation_coefficient": 0.61,
+      "achievement_ranges": {
+        "10+": {"avg_interview_rate": 0.35, "sample_size": 5000},
+        "5-9": {"avg_interview_rate": 0.28, "sample_size": 10000},
+        "1-4": {"avg_interview_rate": 0.18, "sample_size": 8000},
+        "0": {"avg_interview_rate": 0.12, "sample_size": 2000}
+      }
+    }
+  },
+  "industry_benchmarks": {
+    "technology": {
+      "avg_response_rate": 0.28,
+      "avg_interview_rate": 0.15,
+      "avg_offer_rate": 0.06,
+      "avg_time_to_response": 7.2,
+      "competitive_ats_score": 85
+    },
+    "marketing": {
+      "avg_response_rate": 0.25,
+      "avg_interview_rate": 0.12,
+      "avg_offer_rate": 0.05,
+      "avg_time_to_response": 8.5,
+      "competitive_ats_score": 82
+    },
+    "finance": {
+      "avg_response_rate": 0.22,
+      "avg_interview_rate": 0.10,
+      "avg_offer_rate": 0.04,
+      "avg_time_to_response": 9.8,
+      "competitive_ats_score": 88
+    }
+  },
+  "success_factors": [
+    {
+      "factor": "High ATS Score (85+)",
+      "impact_on_response_rate": 0.65,
+      "impact_on_interview_rate": 0.58,
+      "importance": "Critical"
+    },
+    {
+      "factor": "Quantified Achievements (5+)",
+      "impact_on_response_rate": 0.42,
+      "impact_on_interview_rate": 0.48,
+      "importance": "High"
+    },
+    {
+      "factor": "Keyword Optimization",
+      "impact_on_response_rate": 0.38,
+      "impact_on_interview_rate": 0.35,
+      "importance": "High"
+    },
+    {
+      "factor": "Professional Formatting",
+      "impact_on_response_rate": 0.25,
+      "impact_on_interview_rate": 0.22,
+      "importance": "Medium"
+    },
+    {
+      "factor": "Relevant Experience Match",
+      "impact_on_response_rate": 0.55,
+      "impact_on_interview_rate": 0.62,
+      "importance": "Critical"
+    }
+  ]
+}

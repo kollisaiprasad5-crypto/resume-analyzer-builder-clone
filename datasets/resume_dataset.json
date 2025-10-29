@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "dataset_name": "Resume Training Dataset",
+    "total_records": 50000,
+    "description": "Anonymized resumes with ATS compatibility scores and success metrics",
+    "last_updated": "2024-01-15",
+    "version": "1.0"
+  },
+  "sample_data": [
+    {
+      "id": "resume_001",
+      "text": "John Smith\nSoftware Engineer\nEmail: john.smith@email.com\nPhone: (555) 123-4567\nLocation: San Francisco, CA\n\nPROFESSIONAL SUMMARY\nExperienced software engineer with 5+ years developing scalable web applications. Increased team productivity by 30% through process improvements and mentoring junior developers.\n\nEXPERIENCE\nSenior Software Engineer | Tech Corp | 2020-2024\n• Developed 15+ web applications using React, Node.js, and Python\n• Led team of 4 developers on $2M revenue-generating project\n• Reduced bug reports by 40% through improved testing practices\n• Implemented CI/CD pipeline reducing deployment time by 60%\n\nSoftware Engineer | StartupXYZ | 2018-2020\n• Built RESTful APIs serving 100k+ daily active users\n• Optimized database queries improving response time by 50%\n• Collaborated with cross-functional teams on product roadmap\n\nEDUCATION\nBachelor of Science in Computer Science\nUniversity of California, Berkeley | 2014-2018\nGPA: 3.7/4.0\n\nSKILLS\nTechnical: JavaScript, Python, React, Node.js, SQL, AWS, Docker, Git\nSoft Skills: Leadership, Problem-solving, Communication, Agile methodology",
+      "industry": "Technology",
+      "experience_level": "Senior",
+      "education_level": "Bachelor",
+      "ats_score": 92,
+      "sections": {
+        "contact": {
+          "present": true,
+          "score": 95,
+          "content": "John Smith\nSoftware Engineer\nEmail: john.smith@email.com\nPhone: (555) 123-4567\nLocation: San Francisco, CA"
+        },
+        "summary": {
+          "present": true,
+          "score": 88,
+          "content": "Experienced software engineer with 5+ years developing scalable web applications..."
+        },
+        "experience": {
+          "present": true,
+          "score": 94,
+          "content": "Senior Software Engineer | Tech Corp | 2020-2024..."
+        },
+        "education": {
+          "present": true,
+          "score": 90,
+          "content": "Bachelor of Science in Computer Science..."
+        },
+        "skills": {
+          "present": true,
+          "score": 85,
+          "content": "Technical: JavaScript, Python, React..."
+        }
+      },
+      "keywords": ["JavaScript", "Python", "React", "Node.js", "SQL", "AWS", "Docker", "Git", "Leadership", "Agile"],
+      "success_metrics": {
+        "interview_rate": 0.25,
+        "response_rate": 0.15,
+        "hire_rate": 0.08
+      },
+      "application_outcomes": [
+        {"company": "Google", "position": "Senior SWE", "outcome": "interview", "date": "2024-01-10"},
+        {"company": "Meta", "position": "Software Engineer", "outcome": "hired", "date": "2024-02-15"},
+        {"company": "Amazon", "position": "SDE II", "outcome": "rejected", "date": "2024-01-20"}
+      ]
+    },
+    {
+      "id": "resume_002", 
+      "text": "Sarah Johnson\nMarketing Manager\nsarah.johnson@email.com\n(555) 987-6543\nNew York, NY\n\nOBJECTIVE\nResults-driven marketing professional with 7+ years experience in digital marketing and brand management. Seeking to leverage expertise in data-driven campaigns to drive growth.\n\nPROFESSIONAL EXPERIENCE\nMarketing Manager | Digital Agency Inc | 2021-2024\n• Managed $500K annual marketing budget across multiple channels\n• Increased lead generation by 150% through targeted campaigns\n• Led team of 6 marketing specialists and designers\n• Implemented marketing automation reducing manual work by 70%\n\nDigital Marketing Specialist | Brand Co | 2019-2021\n• Developed social media strategy increasing followers by 200%\n• Created content calendar and managed 5 social platforms\n• Analyzed campaign performance using Google Analytics and Tableau\n• Collaborated with sales team to align marketing and sales goals\n\nMarketing Coordinator | Startup Marketing | 2017-2019\n• Assisted in planning and executing marketing campaigns\n• Managed email marketing campaigns with 25% open rate\n• Coordinated trade shows and marketing events\n• Maintained CRM database and lead scoring system\n\nEDUCATION\nMaster of Business Administration (MBA)\nNew York University | 2015-2017\n\nBachelor of Arts in Marketing\nBoston University | 2011-2015\n\nCERTIFICATIONS\n• Google Ads Certified\n• HubSpot Content Marketing Certified\n• Facebook Blueprint Certified\n\nSKILLS\nDigital Marketing: SEO, SEM, Social Media, Email Marketing, Content Marketing\nAnalytics: Google Analytics, Tableau, Excel, SQL\nTools: HubSpot, Salesforce, Mailchimp, Hootsuite, Canva\nSoft Skills: Project Management, Team Leadership, Strategic Planning",
+      "industry": "Marketing",
+      "experience_level": "Mid-Senior",
+      "education_level": "Master",
+      "ats_score": 87,
+      "sections": {
+        "contact": {
+          "present": true,
+          "score": 92,
+          "content": "Sarah Johnson\nMarketing Manager\nsarah.johnson@email.com..."
+        },
+        "summary": {
+          "present": true,
+          "score": 85,
+          "content": "Results-driven marketing professional with 7+ years experience..."
+        },
+        "experience": {
+          "present": true,
+          "score": 90,
+          "content": "Marketing Manager | Digital Agency Inc | 2021-2024..."
+        },
+        "education": {
+          "present": true,
+          "score": 88,
+          "content": "Master of Business Administration (MBA)..."
+        },
+        "skills": {
+          "present": true,
+          "score": 82,
+          "content": "Digital Marketing: SEO, SEM, Social Media..."
+        }
+      },
+      "keywords": ["Digital Marketing", "SEO", "SEM", "Google Analytics", "HubSpot", "Salesforce", "Project Management", "Team Leadership"],
+      "success_metrics": {
+        "interview_rate": 0.22,
+        "response_rate": 0.12,
+        "hire_rate": 0.06
+      }
+    }
+  ],
+  "statistics": {
+    "industries": {
+      "Technology": 15000,
+      "Marketing": 8000,
+      "Finance": 7000,
+      "Healthcare": 6000,
+      "Education": 5000,
+      "Other": 9000
+    },
+    "experience_levels": {
+      "Entry": 12000,
+      "Mid": 18000,
+      "Senior": 15000,
+      "Executive": 5000
+    },
+    "average_ats_score": 78.5,
+    "success_rate_correlation": 0.73
+  }
+}

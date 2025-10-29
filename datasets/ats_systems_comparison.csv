@@ -1,0 +1,21 @@
+ats_system,company_size_focus,parsing_accuracy,keyword_strictness,resume_format_support,ai_capabilities,market_share,avg_processing_time,cost_tier
+Workday,Enterprise,92,High,PDF/DOCX/TXT,Advanced,28,3.2,High
+Greenhouse,Mid-Large,89,Medium,PDF/DOCX,Standard,22,2.8,Medium
+Lever,Startup-Mid,87,Medium,PDF/DOCX/TXT,Standard,18,2.5,Medium
+iCIMS,Large-Enterprise,85,Medium-High,PDF/DOCX,Basic,16,4.1,High
+Taleo,Enterprise,83,High,PDF/DOCX,Basic,12,4.8,High
+BambooHR,Small-Mid,81,Low-Medium,PDF/DOCX,Basic,8,2.1,Low
+JazzHR,Small,79,Low,PDF/DOCX,Basic,6,1.9,Low
+SmartRecruiters,Mid-Large,88,Medium,PDF/DOCX/TXT,Standard,15,3.0,Medium
+Jobvite,Mid,84,Medium,PDF/DOCX,Standard,11,2.7,Medium
+Bullhorn,Staffing,86,Medium-High,PDF/DOCX,Standard,9,3.5,Medium
+Recruiterbox,Small-Mid,80,Low-Medium,PDF/DOCX,Basic,4,2.3,Low
+Zoho Recruit,Small,78,Low,PDF/DOCX,Basic,3,2.0,Low
+ADP,Enterprise,90,High,PDF/DOCX,Advanced,14,3.8,High
+UltiPro,Large,88,Medium-High,PDF/DOCX,Standard,7,3.4,Medium
+SuccessFactors,Enterprise,91,High,PDF/DOCX,Advanced,13,3.6,High
+Cornerstone OnDemand,Large,87,Medium-High,PDF/DOCX,Standard,5,3.1,Medium
+Paycom,Mid-Large,85,Medium,PDF/DOCX,Standard,4,2.9,Medium
+Namely,Mid,82,Medium,PDF/DOCX,Basic,2,2.6,Low
+Personio,Small-Mid,83,Medium,PDF/DOCX,Standard,3,2.4,Medium
+Workable,Small-Mid,86,Medium,PDF/DOCX/TXT,Standard,8,2.2,Low

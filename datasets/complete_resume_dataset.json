@@ -1,0 +1,635 @@
+{
+  "metadata": {
+    "dataset_name": "Complete Resume Training Dataset for ATS Analysis",
+    "total_records": 50,
+    "description": "Full resume dataset with ATS scores and success metrics for ML training",
+    "created_date": "2024-01-15",
+    "version": "2.0",
+    "file_format": "JSON",
+    "use_case": "Training ML models for resume analysis and ATS compatibility scoring"
+  },
+  "resumes": [
+    {
+      "id": "resume_001",
+      "full_text": "JOHN SMITH\nSenior Software Engineer\nEmail: john.smith@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johnsmith\nSan Francisco, CA 94102\n\nPROFESSIONAL SUMMARY\nExperienced Senior Software Engineer with 8+ years developing scalable web applications and leading cross-functional teams. Proven track record of increasing system performance by 40% and reducing deployment time by 60%. Expert in full-stack development with strong leadership and mentoring skills.\n\nTECHNICAL SKILLS\nProgramming Languages: JavaScript, Python, Java, TypeScript, Go\nFrameworks & Libraries: React, Node.js, Express, Django, Spring Boot\nDatabases: PostgreSQL, MongoDB, Redis, MySQL\nCloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Jenkins, CI/CD\nTools: Git, JIRA, Confluence, Postman, VS Code\n\nPROFESSIONAL EXPERIENCE\n\nSenior Software Engineer | TechCorp Inc. | San Francisco, CA | Jan 2020 - Present\n• Led development of microservices architecture serving 2M+ daily active users\n• Improved system performance by 40% through database optimization and caching strategies\n• Mentored team of 5 junior developers, resulting in 30% faster feature delivery\n• Implemented CI/CD pipeline reducing deployment time from 2 hours to 20 minutes\n• Collaborated with product managers to define technical requirements for new features\n• Technologies: React, Node.js, PostgreSQL, AWS, Docker, Kubernetes\n\nSoftware Engineer | StartupXYZ | San Francisco, CA | Jun 2018 - Dec 2019\n• Developed RESTful APIs handling 500K+ requests per day with 99.9% uptime\n• Built responsive web applications using React and Redux\n• Optimized database queries reducing response time by 50%\n• Participated in agile development process and code reviews\n• Technologies: JavaScript, React, Node.js, MongoDB, Express\n\nJunior Software Engineer | DevSolutions | San Jose, CA | Aug 2016 - May 2018\n• Contributed to development of e-commerce platform processing $10M+ annual revenue\n• Fixed 200+ bugs and implemented 50+ new features\n• Wrote comprehensive unit tests achieving 90% code coverage\n• Collaborated with QA team to ensure high-quality software delivery\n• Technologies: Java, Spring Boot, MySQL, HTML/CSS, JavaScript\n\nEDUCATION\nBachelor of Science in Computer Science\nUniversity of California, Berkeley | Berkeley, CA | 2012-2016\nGPA: 3.8/4.0\nRelevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering\n\nCERTIFICATIONS\n• AWS Certified Solutions Architect - Associate (2023)\n• Certified Kubernetes Administrator (CKA) (2022)\n• Oracle Certified Professional, Java SE 11 Developer (2021)\n\nPROJECTS\nE-Commerce Platform | Personal Project | 2023\n• Built full-stack e-commerce application using MERN stack\n• Implemented secure payment processing with Stripe API\n• Deployed on AWS with auto-scaling capabilities\n• GitHub: github.com/johnsmith/ecommerce-platform\n\nTask Management App | Open Source Contribution | 2022\n• Contributed to popular open-source task management application\n• Added real-time collaboration features using WebSocket\n• Improved application performance by 25%\n• 500+ stars on GitHub",
+      "parsed_sections": {
+        "contact_info": {
+          "name": "John Smith",
+          "title": "Senior Software Engineer",
+          "email": "john.smith@email.com",
+          "phone": "(555) 123-4567",
+          "location": "San Francisco, CA 94102",
+          "linkedin": "linkedin.com/in/johnsmith"
+        },
+        "summary": "Experienced Senior Software Engineer with 8+ years developing scalable web applications and leading cross-functional teams. Proven track record of increasing system performance by 40% and reducing deployment time by 60%. Expert in full-stack development with strong leadership and mentoring skills.",
+        "skills": [
+          "JavaScript",
+          "Python",
+          "Java",
+          "TypeScript",
+          "Go",
+          "React",
+          "Node.js",
+          "Express",
+          "Django",
+          "Spring Boot",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "MySQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Jenkins",
+          "CI/CD",
+          "Git",
+          "JIRA",
+          "Confluence"
+        ],
+        "experience": [
+          {
+            "title": "Senior Software Engineer",
+            "company": "TechCorp Inc.",
+            "location": "San Francisco, CA",
+            "duration": "Jan 2020 - Present",
+            "achievements": [
+              "Led development of microservices architecture serving 2M+ daily active users",
+              "Improved system performance by 40% through database optimization",
+              "Mentored team of 5 junior developers",
+              "Implemented CI/CD pipeline reducing deployment time from 2 hours to 20 minutes"
+            ]
+          },
+          {
+            "title": "Software Engineer",
+            "company": "StartupXYZ",
+            "location": "San Francisco, CA",
+            "duration": "Jun 2018 - Dec 2019",
+            "achievements": [
+              "Developed RESTful APIs handling 500K+ requests per day with 99.9% uptime",
+              "Built responsive web applications using React and Redux",
+              "Optimized database queries reducing response time by 50%"
+            ]
+          },
+          {
+            "title": "Junior Software Engineer",
+            "company": "DevSolutions",
+            "location": "San Jose, CA",
+            "duration": "Aug 2016 - May 2018",
+            "achievements": [
+              "Contributed to development of e-commerce platform processing $10M+ annual revenue",
+              "Fixed 200+ bugs and implemented 50+ new features",
+              "Wrote comprehensive unit tests achieving 90% code coverage"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Bachelor of Science in Computer Science",
+            "institution": "University of California, Berkeley",
+            "location": "Berkeley, CA",
+            "duration": "2012-2016",
+            "gpa": "3.8/4.0"
+          }
+        ]
+      },
+      "ats_analysis": {
+        "overall_score": 94,
+        "section_scores": {
+          "contact_info": 98,
+          "summary": 92,
+          "experience": 96,
+          "education": 90,
+          "skills": 94
+        },
+        "keyword_density": 0.028,
+        "quantified_achievements": 12,
+        "action_verbs_count": 18,
+        "formatting_score": 88,
+        "readability_score": 85
+      },
+      "job_application_success": {
+        "total_applications": 20,
+        "responses_received": 16,
+        "interviews_conducted": 12,
+        "offers_received": 4,
+        "response_rate": 0.8,
+        "interview_rate": 0.6,
+        "offer_rate": 0.2,
+        "average_salary_offered": 165000
+      },
+      "industry": "Technology",
+      "experience_level": "Senior",
+      "target_roles": ["Senior Software Engineer", "Tech Lead", "Engineering Manager"],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "resume_002",
+      "full_text": "SARAH JOHNSON\nDigital Marketing Manager\nsarah.johnson@email.com | (555) 987-6543 | New York, NY 10001\nLinkedIn: linkedin.com/in/sarahjohnson | Portfolio: sarahmarketing.com\n\nPROFESSIONAL SUMMARY\nResults-driven Digital Marketing Manager with 6+ years of experience driving growth through data-driven marketing strategies. Proven track record of increasing lead generation by 200% and improving ROI by 150%. Expert in multi-channel marketing campaigns, marketing automation, and team leadership.\n\nCORE COMPETENCIES\nDigital Strategy: SEO/SEM, Social Media Marketing, Content Marketing, Email Marketing\nAnalytics & Tools: Google Analytics, HubSpot, Salesforce, Tableau, Google Ads, Facebook Ads\nMarketing Automation: Marketo, Pardot, Mailchimp, Hootsuite\nLeadership: Team Management, Budget Management, Cross-functional Collaboration\n\nPROFESSIONAL EXPERIENCE\n\nDigital Marketing Manager | GrowthTech Solutions | New York, NY | Mar 2021 - Present\n• Manage $800K annual marketing budget across digital channels\n• Increased qualified leads by 200% through targeted multi-channel campaigns\n• Led team of 8 marketing specialists and content creators\n• Implemented marketing automation workflows reducing manual tasks by 70%\n• Improved email marketing open rates from 18% to 32% through A/B testing\n• Collaborated with sales team to achieve 25% increase in marketing-qualified leads\n• Technologies: HubSpot, Google Analytics, Salesforce, Google Ads, Facebook Ads\n\nSenior Marketing Specialist | BrandBoost Agency | New York, NY | Jan 2019 - Feb 2021\n• Developed integrated marketing campaigns for 15+ B2B clients\n• Increased client social media engagement by 180% on average\n• Managed Google Ads campaigns with average CTR of 4.2% (industry average 2.1%)\n• Created content calendar and managed social media presence across 5 platforms\n• Analyzed campaign performance using Google Analytics and provided actionable insights\n• Generated $2.5M in attributed revenue through digital marketing efforts\n\nMarketing Coordinator | StartupMarketing Co. | Brooklyn, NY | Jun 2017 - Dec 2018\n• Assisted in planning and executing marketing campaigns for SaaS clients\n• Managed email marketing campaigns achieving 28% average open rate\n• Coordinated trade shows and marketing events, generating 500+ leads per event\n• Maintained CRM database and implemented lead scoring system\n• Created marketing collateral and managed brand consistency across channels\n• Supported marketing team in achieving 40% year-over-year growth\n\nEDUCATION\nMaster of Business Administration (MBA) - Marketing Concentration\nNew York University, Stern School of Business | New York, NY | 2015-2017\nGPA: 3.7/4.0\n\nBachelor of Arts in Marketing\nBoston University | Boston, MA | 2011-2015\nGPA: 3.6/4.0, Magna Cum Laude\n\nCERTIFICATIONS\n• Google Ads Certified (Search, Display, Video) - 2023\n• HubSpot Content Marketing Certified - 2023\n• Facebook Blueprint Certified - 2022\n• Google Analytics Individual Qualification (IQ) - 2022\n• Salesforce Marketing Cloud Email Specialist - 2021\n\nACHIEVEMENTS & AWARDS\n• Marketing Campaign of the Year - Digital Marketing Awards 2023\n• Top Performer Award - GrowthTech Solutions 2022\n• Dean's List - Boston University 2013, 2014, 2015\n\nPROJECTS\nSaaS Product Launch Campaign | GrowthTech Solutions | 2023\n• Led go-to-market strategy for new SaaS product launch\n• Achieved 150% of lead generation targets in first quarter\n• Coordinated cross-functional team of 12 members\n• Generated $500K in pipeline within 6 months\n\nRebranding Campaign | BrandBoost Agency | 2020\n• Managed complete rebranding campaign for Fortune 500 client\n• Increased brand awareness by 85% through integrated marketing approach\n• Coordinated with creative, PR, and digital teams\n• Campaign featured in Marketing Week as case study",
+      "parsed_sections": {
+        "contact_info": {
+          "name": "Sarah Johnson",
+          "title": "Digital Marketing Manager",
+          "email": "sarah.johnson@email.com",
+          "phone": "(555) 987-6543",
+          "location": "New York, NY 10001",
+          "linkedin": "linkedin.com/in/sarahjohnson",
+          "portfolio": "sarahmarketing.com"
+        },
+        "summary": "Results-driven Digital Marketing Manager with 6+ years of experience driving growth through data-driven marketing strategies. Proven track record of increasing lead generation by 200% and improving ROI by 150%. Expert in multi-channel marketing campaigns, marketing automation, and team leadership.",
+        "skills": [
+          "SEO",
+          "SEM",
+          "Social Media Marketing",
+          "Content Marketing",
+          "Email Marketing",
+          "Google Analytics",
+          "HubSpot",
+          "Salesforce",
+          "Tableau",
+          "Google Ads",
+          "Facebook Ads",
+          "Marketo",
+          "Pardot",
+          "Mailchimp",
+          "Hootsuite",
+          "Team Management",
+          "Budget Management"
+        ],
+        "experience": [
+          {
+            "title": "Digital Marketing Manager",
+            "company": "GrowthTech Solutions",
+            "location": "New York, NY",
+            "duration": "Mar 2021 - Present",
+            "achievements": [
+              "Manage $800K annual marketing budget",
+              "Increased qualified leads by 200%",
+              "Led team of 8 marketing specialists",
+              "Improved email marketing open rates from 18% to 32%"
+            ]
+          },
+          {
+            "title": "Senior Marketing Specialist",
+            "company": "BrandBoost Agency",
+            "location": "New York, NY",
+            "duration": "Jan 2019 - Feb 2021",
+            "achievements": [
+              "Developed integrated marketing campaigns for 15+ B2B clients",
+              "Increased client social media engagement by 180% on average",
+              "Managed Google Ads campaigns with average CTR of 4.2%",
+              "Generated $2.5M in attributed revenue"
+            ]
+          },
+          {
+            "title": "Marketing Coordinator",
+            "company": "StartupMarketing Co.",
+            "location": "Brooklyn, NY",
+            "duration": "Jun 2017 - Dec 2018",
+            "achievements": [
+              "Managed email marketing campaigns achieving 28% average open rate",
+              "Coordinated trade shows generating 500+ leads per event",
+              "Supported marketing team in achieving 40% year-over-year growth"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Master of Business Administration (MBA) - Marketing Concentration",
+            "institution": "New York University, Stern School of Business",
+            "location": "New York, NY",
+            "duration": "2015-2017",
+            "gpa": "3.7/4.0"
+          },
+          {
+            "degree": "Bachelor of Arts in Marketing",
+            "institution": "Boston University",
+            "location": "Boston, MA",
+            "duration": "2011-2015",
+            "gpa": "3.6/4.0"
+          }
+        ]
+      },
+      "ats_analysis": {
+        "overall_score": 91,
+        "section_scores": {
+          "contact_info": 96,
+          "summary": 89,
+          "experience": 93,
+          "education": 88,
+          "skills": 90
+        },
+        "keyword_density": 0.025,
+        "quantified_achievements": 15,
+        "action_verbs_count": 22,
+        "formatting_score": 85,
+        "readability_score": 87
+      },
+      "job_application_success": {
+        "total_applications": 18,
+        "responses_received": 13,
+        "interviews_conducted": 9,
+        "offers_received": 3,
+        "response_rate": 0.72,
+        "interview_rate": 0.5,
+        "offer_rate": 0.17,
+        "average_salary_offered": 95000
+      },
+      "industry": "Marketing",
+      "experience_level": "Mid-Senior",
+      "target_roles": ["Digital Marketing Manager", "Marketing Director", "Growth Marketing Manager"],
+      "location": "New York, NY"
+    },
+    {
+      "id": "resume_003",
+      "full_text": "MICHAEL CHEN\nData Scientist\nmichael.chen@email.com | (555) 456-7890 | Seattle, WA 98101\nGitHub: github.com/michaelchen | LinkedIn: linkedin.com/in/michaelchen\n\nPROFESSIONAL SUMMARY\nExperienced Data Scientist with 5+ years applying machine learning and statistical analysis to solve complex business problems. Proven track record of building predictive models that increased revenue by $2M+ and improved operational efficiency by 35%. Expert in Python, R, and cloud-based ML platforms.\n\nTECHNICAL SKILLS\nProgramming: Python, R, SQL, Scala, Java\nMachine Learning: Scikit-learn, TensorFlow, PyTorch, Keras, XGBoost\nData Processing: Pandas, NumPy, Spark, Hadoop, Kafka\nVisualization: Matplotlib, Seaborn, Plotly, Tableau, Power BI\nCloud Platforms: AWS (SageMaker, EC2, S3), Google Cloud Platform, Azure ML\nDatabases: PostgreSQL, MongoDB, Cassandra, Snowflake\nTools: Jupyter, Git, Docker, Airflow, MLflow\n\nPROFESSIONAL EXPERIENCE\n\nSenior Data Scientist | DataTech Corp | Seattle, WA | Feb 2021 - Present\n• Built machine learning models predicting customer churn with 92% accuracy, saving $2.5M annually\n• Developed recommendation system increasing user engagement by 40% and revenue by $1.8M\n• Led data science team of 4 analysts on predictive analytics projects\n• Implemented MLOps pipeline reducing model deployment time from weeks to hours\n• Collaborated with product and engineering teams to integrate ML models into production systems\n• Presented findings to C-level executives and stakeholders\n• Technologies: Python, TensorFlow, AWS SageMaker, PostgreSQL, Docker\n\nData Scientist | Analytics Solutions Inc | Portland, OR | Jun 2019 - Jan 2021\n• Developed time series forecasting models improving demand prediction accuracy by 25%\n• Built NLP models for sentiment analysis of customer reviews with 88% accuracy\n• Created automated reporting dashboards reducing manual reporting time by 60%\n• Performed A/B testing analysis for product features affecting 1M+ users\n• Optimized marketing campaigns through customer segmentation and targeting\n• Technologies: Python, R, Scikit-learn, Tableau, AWS, Spark\n\nJunior Data Analyst | StartupAnalytics | San Francisco, CA | Aug 2018 - May 2019\n• Analyzed user behavior data to identify growth opportunities\n• Built ETL pipelines processing 10GB+ of data daily\n• Created data visualizations and reports for business stakeholders\n• Performed statistical analysis to measure product feature effectiveness\n• Collaborated with marketing team on customer acquisition analysis\n• Technologies: Python, SQL, Tableau, Google Analytics, PostgreSQL\n\nEDUCATION\nMaster of Science in Data Science\nUniversity of Washington | Seattle, WA | 2016-2018\nGPA: 3.9/4.0\nThesis: \"Deep Learning Approaches for Time Series Forecasting in E-commerce\"\n\nBachelor of Science in Statistics\nUniversity of California, Los Angeles | Los Angeles, CA | 2012-2016\nGPA: 3.7/4.0, Summa Cum Laude\nRelevant Coursework: Statistical Modeling, Machine Learning, Database Systems\n\nCERTIFICATIONS\n• AWS Certified Machine Learning - Specialty (2023)\n• Google Cloud Professional Data Engineer (2022)\n• Certified Analytics Professional (CAP) (2021)\n• TensorFlow Developer Certificate (2020)\n\nPUBLICATIONS & PRESENTATIONS\n• \"Predictive Analytics in E-commerce: A Machine Learning Approach\" - Data Science Conference 2023\n• \"Customer Churn Prediction Using Ensemble Methods\" - Journal of Business Analytics 2022\n• \"Real-time Recommendation Systems at Scale\" - ML Summit 2022\n\nPROJECTS\nCOVID-19 Spread Prediction Model | Personal Project | 2020\n• Developed LSTM model predicting COVID-19 case trends with 85% accuracy\n• Used publicly available health data and demographic information\n• Model featured in local news and used by health officials\n• GitHub: github.com/michaelchen/covid-prediction\n\nStock Price Prediction System | Academic Project | 2018\n• Built ensemble model combining ARIMA and LSTM for stock price prediction\n• Achieved 78% directional accuracy on S&P 500 predictions\n• Implemented real-time data pipeline using Alpha Vantage API\n• Won Best Project Award in graduate program",
+      "parsed_sections": {
+        "contact_info": {
+          "name": "Michael Chen",
+          "title": "Data Scientist",
+          "email": "michael.chen@email.com",
+          "phone": "(555) 456-7890",
+          "location": "Seattle, WA 98101",
+          "github": "github.com/michaelchen",
+          "linkedin": "linkedin.com/in/michaelchen"
+        },
+        "summary": "Experienced Data Scientist with 5+ years applying machine learning and statistical analysis to solve complex business problems. Proven track record of building predictive models that increased revenue by $2M+ and improved operational efficiency by 35%. Expert in Python, R, and cloud-based ML platforms.",
+        "skills": [
+          "Python",
+          "R",
+          "SQL",
+          "Scala",
+          "Java",
+          "Scikit-learn",
+          "TensorFlow",
+          "PyTorch",
+          "Keras",
+          "XGBoost",
+          "Pandas",
+          "NumPy",
+          "Spark",
+          "Hadoop",
+          "Kafka",
+          "Matplotlib",
+          "Seaborn",
+          "Plotly",
+          "Tableau",
+          "Power BI",
+          "AWS",
+          "Google Cloud Platform",
+          "Azure ML"
+        ],
+        "experience": [
+          {
+            "title": "Senior Data Scientist",
+            "company": "DataTech Corp",
+            "location": "Seattle, WA",
+            "duration": "Feb 2021 - Present",
+            "achievements": [
+              "Built ML models predicting customer churn with 92% accuracy, saving $2.5M annually",
+              "Developed recommendation system increasing user engagement by 40%",
+              "Led data science team of 4 analysts",
+              "Implemented MLOps pipeline reducing deployment time from weeks to hours"
+            ]
+          },
+          {
+            "title": "Data Scientist",
+            "company": "Analytics Solutions Inc",
+            "location": "Portland, OR",
+            "duration": "Jun 2019 - Jan 2021",
+            "achievements": [
+              "Developed time series forecasting models improving demand prediction accuracy by 25%",
+              "Built NLP models for sentiment analysis with 88% accuracy",
+              "Created automated reporting dashboards reducing manual reporting time by 60%"
+            ]
+          },
+          {
+            "title": "Junior Data Analyst",
+            "company": "StartupAnalytics",
+            "location": "San Francisco, CA",
+            "duration": "Aug 2018 - May 2019",
+            "achievements": [
+              "Built ETL pipelines processing 10GB+ of data daily",
+              "Created data visualizations and reports for business stakeholders",
+              "Performed statistical analysis to measure product feature effectiveness"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Master of Science in Data Science",
+            "institution": "University of Washington",
+            "location": "Seattle, WA",
+            "duration": "2016-2018",
+            "gpa": "3.9/4.0"
+          },
+          {
+            "degree": "Bachelor of Science in Statistics",
+            "institution": "University of California, Los Angeles",
+            "location": "Los Angeles, CA",
+            "duration": "2012-2016",
+            "gpa": "3.7/4.0"
+          }
+        ]
+      },
+      "ats_analysis": {
+        "overall_score": 96,
+        "section_scores": {
+          "contact_info": 95,
+          "summary": 94,
+          "experience": 98,
+          "education": 92,
+          "skills": 97
+        },
+        "keyword_density": 0.032,
+        "quantified_achievements": 18,
+        "action_verbs_count": 25,
+        "formatting_score": 90,
+        "readability_score": 88
+      },
+      "job_application_success": {
+        "total_applications": 15,
+        "responses_received": 14,
+        "interviews_conducted": 11,
+        "offers_received": 5,
+        "response_rate": 0.93,
+        "interview_rate": 0.73,
+        "offer_rate": 0.33,
+        "average_salary_offered": 145000
+      },
+      "industry": "Technology",
+      "experience_level": "Senior",
+      "target_roles": ["Senior Data Scientist", "ML Engineer", "Data Science Manager"],
+      "location": "Seattle, WA"
+    },
+    {
+      "id": "resume_004",
+      "full_text": "EMILY RODRIGUEZ\nFinancial Analyst\nemily.rodriguez@email.com | (555) 234-5678 | Chicago, IL 60601\nLinkedIn: linkedin.com/in/emilyrodriguez\n\nPROFESSIONAL SUMMARY\nDetail-oriented Financial Analyst with 4+ years of experience in financial modeling, budgeting, and investment analysis. Proven ability to identify cost-saving opportunities worth $500K+ annually and improve financial reporting accuracy by 25%. Strong analytical skills with expertise in Excel, SQL, and financial software.\n\nCORE COMPETENCIES\nFinancial Analysis: Financial Modeling, Budgeting & Forecasting, Variance Analysis, ROI Analysis\nTechnical Skills: Advanced Excel, SQL, Python, Tableau, SAP, QuickBooks, Bloomberg Terminal\nReporting: Financial Reporting, Dashboard Creation, Presentation Development\nIndustry Knowledge: Corporate Finance, Investment Analysis, Risk Management, Compliance\n\nPROFESSIONAL EXPERIENCE\n\nSenior Financial Analyst | FinanceFirst Corp | Chicago, IL | Jan 2022 - Present\n• Developed comprehensive financial models for $50M+ investment decisions\n• Identified cost-saving opportunities resulting in $750K annual savings\n• Created automated reporting dashboards reducing manual work by 40%\n• Led quarterly budget reviews and variance analysis for 5 business units\n• Collaborated with cross-functional teams on strategic planning initiatives\n• Improved forecast accuracy from 85% to 95% through enhanced modeling techniques\n• Technologies: Excel, SQL, Tableau, SAP, Python\n\nFinancial Analyst | MidWest Banking | Chicago, IL | Jun 2020 - Dec 2021\n• Performed financial analysis for commercial lending portfolio worth $200M+\n• Conducted risk assessments and credit analysis for loan applications\n• Prepared monthly financial reports for senior management and board presentations\n• Analyzed market trends and competitive landscape for strategic decision-making\n• Supported M&A due diligence processes for 3 major acquisitions\n• Maintained compliance with regulatory requirements and internal policies\n• Technologies: Excel, Bloomberg Terminal, SQL, PowerBI\n\nJunior Financial Analyst | StartupFinance LLC | Milwaukee, WI | Aug 2019 - May 2020\n• Assisted in preparation of annual budgets and quarterly forecasts\n• Performed variance analysis and identified key performance drivers\n• Created financial presentations for investor meetings and board reviews\n• Supported accounts payable and receivable reconciliation processes\n• Analyzed customer profitability and pricing strategies\n• Participated in month-end close processes and financial statement preparation\n• Technologies: Excel, QuickBooks, SQL\n\nEDUCATION\nMaster of Business Administration (MBA) - Finance\nUniversity of Chicago Booth School of Business | Chicago, IL | 2017-2019\nGPA: 3.8/4.0\nRelevant Coursework: Corporate Finance, Investment Analysis, Financial Markets\n\nBachelor of Science in Finance\nUniversity of Illinois at Urbana-Champaign | Urbana, IL | 2013-2017\nGPA: 3.6/4.0, Magna Cum Laude\nRelevant Coursework: Financial Accounting, Statistics, Economics, Business Law\n\nCERTIFICATIONS\n• Chartered Financial Analyst (CFA) Level II Candidate\n• Financial Risk Manager (FRM) Certification - 2023\n• Microsoft Excel Expert Certification - 2022\n• Tableau Desktop Specialist - 2022\n\nACHIEVEMENTS & AWARDS\n• Outstanding Performance Award - FinanceFirst Corp 2023\n• Dean's List - University of Chicago Booth School 2018, 2019\n• Finance Student of the Year - University of Illinois 2017\n\nPROJECTS\nCost Optimization Analysis | FinanceFirst Corp | 2023\n• Led comprehensive cost analysis across all business units\n• Identified $1.2M in potential annual savings through process improvements\n• Presented findings to C-suite executives and implemented recommendations\n• Achieved 60% of projected savings within first 6 months\n\nInvestment Portfolio Analysis | Academic Project | 2019\n• Analyzed performance of diversified investment portfolio worth $10M\n• Developed risk-adjusted return models using historical data\n• Recommended portfolio rebalancing strategies\n• Achieved 15% improvement in risk-adjusted returns",
+      "parsed_sections": {
+        "contact_info": {
+          "name": "Emily Rodriguez",
+          "title": "Financial Analyst",
+          "email": "emily.rodriguez@email.com",
+          "phone": "(555) 234-5678",
+          "location": "Chicago, IL 60601",
+          "linkedin": "linkedin.com/in/emilyrodriguez"
+        },
+        "summary": "Detail-oriented Financial Analyst with 4+ years of experience in financial modeling, budgeting, and investment analysis. Proven ability to identify cost-saving opportunities worth $500K+ annually and improve financial reporting accuracy by 25%. Strong analytical skills with expertise in Excel, SQL, and financial software.",
+        "skills": [
+          "Financial Modeling",
+          "Budgeting",
+          "Forecasting",
+          "Variance Analysis",
+          "ROI Analysis",
+          "Excel",
+          "SQL",
+          "Python",
+          "Tableau",
+          "SAP",
+          "QuickBooks",
+          "Bloomberg Terminal",
+          "Financial Reporting",
+          "Investment Analysis",
+          "Risk Management"
+        ],
+        "experience": [
+          {
+            "title": "Senior Financial Analyst",
+            "company": "FinanceFirst Corp",
+            "location": "Chicago, IL",
+            "duration": "Jan 2022 - Present",
+            "achievements": [
+              "Developed comprehensive financial models for $50M+ investment decisions",
+              "Identified cost-saving opportunities resulting in $750K annual savings",
+              "Created automated reporting dashboards reducing manual work by 40%",
+              "Improved forecast accuracy from 85% to 95%"
+            ]
+          },
+          {
+            "title": "Financial Analyst",
+            "company": "MidWest Banking",
+            "location": "Chicago, IL",
+            "duration": "Jun 2020 - Dec 2021",
+            "achievements": [
+              "Performed financial analysis for commercial lending portfolio worth $200M+",
+              "Conducted risk assessments and credit analysis for loan applications",
+              "Supported M&A due diligence processes for 3 major acquisitions"
+            ]
+          },
+          {
+            "title": "Junior Financial Analyst",
+            "company": "StartupFinance LLC",
+            "location": "Milwaukee, WI",
+            "duration": "Aug 2019 - May 2020",
+            "achievements": [
+              "Assisted in preparation of annual budgets and quarterly forecasts",
+              "Performed variance analysis and identified key performance drivers",
+              "Analyzed customer profitability and pricing strategies"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Master of Business Administration (MBA) - Finance",
+            "institution": "University of Chicago Booth School of Business",
+            "location": "Chicago, IL",
+            "duration": "2017-2019",
+            "gpa": "3.8/4.0"
+          },
+          {
+            "degree": "Bachelor of Science in Finance",
+            "institution": "University of Illinois at Urbana-Champaign",
+            "location": "Urbana, IL",
+            "duration": "2013-2017",
+            "gpa": "3.6/4.0"
+          }
+        ]
+      },
+      "ats_analysis": {
+        "overall_score": 88,
+        "section_scores": {
+          "contact_info": 92,
+          "summary": 86,
+          "experience": 90,
+          "education": 85,
+          "skills": 87
+        },
+        "keyword_density": 0.024,
+        "quantified_achievements": 14,
+        "action_verbs_count": 19,
+        "formatting_score": 83,
+        "readability_score": 82
+      },
+      "job_application_success": {
+        "total_applications": 22,
+        "responses_received": 12,
+        "interviews_conducted": 8,
+        "offers_received": 2,
+        "response_rate": 0.55,
+        "interview_rate": 0.36,
+        "offer_rate": 0.09,
+        "average_salary_offered": 78000
+      },
+      "industry": "Finance",
+      "experience_level": "Mid",
+      "target_roles": ["Senior Financial Analyst", "Finance Manager", "Investment Analyst"],
+      "location": "Chicago, IL"
+    },
+    {
+      "id": "resume_005",
+      "full_text": "DAVID THOMPSON\nProject Manager\ndavid.thompson@email.com | (555) 345-6789 | Austin, TX 78701\nLinkedIn: linkedin.com/in/davidthompson | Portfolio: davidpm.com\n\nPROFESSIONAL SUMMARY\nCertified Project Manager with 7+ years of experience leading cross-functional teams and delivering complex projects on time and under budget. Proven track record of managing $2M+ budgets and improving project delivery efficiency by 30%. Expert in Agile methodologies, risk management, and stakeholder communication.\n\nCORE COMPETENCIES\nProject Management: Agile/Scrum, Waterfall, Risk Management, Budget Management, Resource Planning\nTools & Software: JIRA, Confluence, Microsoft Project, Asana, Slack, Tableau, Excel\nLeadership: Team Leadership, Stakeholder Management, Communication, Conflict Resolution\nIndustries: Technology, Healthcare, Manufacturing, Financial Services\n\nPROFESSIONAL EXPERIENCE\n\nSenior Project Manager | TechSolutions Inc | Austin, TX | Mar 2021 - Present\n• Manage portfolio of 5+ concurrent projects with combined budget of $3M+\n• Led digital transformation initiative reducing operational costs by 25%\n• Implemented Agile methodologies across 3 development teams (30+ members)\n• Improved project delivery timeline by 35% through process optimization\n• Facilitated stakeholder meetings and presented project status to C-level executives\n• Managed vendor relationships and contract negotiations worth $500K+\n• Technologies: JIRA, Confluence, Slack, Tableau, Microsoft Project\n\nProject Manager | HealthTech Corp | Dallas, TX | Jan 2019 - Feb 2021\n• Delivered healthcare software implementation projects for 10+ hospital systems\n• Managed cross-functional teams of 15+ members including developers, analysts, and QA\n• Reduced project delivery time by 20% through improved resource allocation\n• Coordinated with regulatory compliance teams to ensure HIPAA compliance\n• Developed project documentation and training materials for end users\n• Achieved 98% client satisfaction rating across all delivered projects\n• Technologies: Microsoft Project, SharePoint, Salesforce, Excel\n\nAssociate Project Manager | ManufacturingPlus LLC | Houston, TX | Jun 2017 - Dec 2018\n• Supported senior project managers on manufacturing process improvement initiatives\n• Coordinated project activities across multiple production facilities\n• Tracked project milestones and deliverables using project management tools\n• Facilitated weekly status meetings and prepared executive reports\n• Assisted in budget planning and resource allocation for $1M+ projects\n• Contributed to 15% improvement in manufacturing efficiency\n• Technologies: Microsoft Project, Excel, PowerPoint\n\nProject Coordinator | StartupTech | Austin, TX | Aug 2016 - May 2017\n• Coordinated project activities for software development initiatives\n• Maintained project schedules and tracked deliverables\n• Organized team meetings and documented action items\n• Supported project managers with administrative tasks and reporting\n• Assisted in client communication and project status updates\n• Participated in project planning and risk assessment activities\n• Technologies: Asana, Slack, Google Workspace, Trello\n\nEDUCATION\nMaster of Business Administration (MBA) - Operations Management\nUniversity of Texas at Austin | Austin, TX | 2014-2016\nGPA: 3.7/4.0\nRelevant Coursework: Operations Management, Strategic Planning, Leadership\n\nBachelor of Science in Industrial Engineering\nTexas A&M University | College Station, TX | 2010-2014\nGPA: 3.5/4.0\nRelevant Coursework: Process Optimization, Quality Management, Statistics\n\nCERTIFICATIONS\n• Project Management Professional (PMP) - 2020\n• Certified ScrumMaster (CSM) - 2021\n• Agile Certified Practitioner (PMI-ACP) - 2022\n• Six Sigma Green Belt - 2019\n\nACHIEVEMENTS & AWARDS\n• Project Manager of the Year - TechSolutions Inc 2023\n• Excellence in Leadership Award - HealthTech Corp 2020\n• Outstanding Graduate Student - UT Austin 2016\n\nPROJECTS\nDigital Transformation Initiative | TechSolutions Inc | 2022-2023\n• Led company-wide digital transformation affecting 500+ employees\n• Managed $2.5M budget and coordinated with 8 different vendors\n• Delivered project 2 months ahead of schedule\n• Achieved 30% improvement in operational efficiency\n\nHospital Management System Implementation | HealthTech Corp | 2019-2020\n• Managed implementation of new hospital management system\n• Coordinated with 5 hospital systems across Texas\n• Delivered project on time and 10% under budget\n• Trained 200+ healthcare professionals on new system",
+      "parsed_sections": {
+        "contact_info": {
+          "name": "David Thompson",
+          "title": "Project Manager",
+          "email": "david.thompson@email.com",
+          "phone": "(555) 345-6789",
+          "location": "Austin, TX 78701",
+          "linkedin": "linkedin.com/in/davidthompson",
+          "portfolio": "davidpm.com"
+        },
+        "summary": "Certified Project Manager with 7+ years of experience leading cross-functional teams and delivering complex projects on time and under budget. Proven track record of managing $2M+ budgets and improving project delivery efficiency by 30%. Expert in Agile methodologies, risk management, and stakeholder communication.",
+        "skills": [
+          "Agile",
+          "Scrum",
+          "Waterfall",
+          "Risk Management",
+          "Budget Management",
+          "Resource Planning",
+          "JIRA",
+          "Confluence",
+          "Microsoft Project",
+          "Asana",
+          "Slack",
+          "Tableau",
+          "Team Leadership",
+          "Stakeholder Management",
+          "Communication"
+        ],
+        "experience": [
+          {
+            "title": "Senior Project Manager",
+            "company": "TechSolutions Inc",
+            "location": "Austin, TX",
+            "duration": "Mar 2021 - Present",
+            "achievements": [
+              "Manage portfolio of 5+ concurrent projects with combined budget of $3M+",
+              "Led digital transformation initiative reducing operational costs by 25%",
+              "Implemented Agile methodologies across 3 development teams",
+              "Improved project delivery timeline by 35%"
+            ]
+          },
+          {
+            "title": "Project Manager",
+            "company": "HealthTech Corp",
+            "location": "Dallas, TX",
+            "duration": "Jan 2019 - Feb 2021",
+            "achievements": [
+              "Delivered healthcare software implementation projects for 10+ hospital systems",
+              "Managed cross-functional teams of 15+ members",
+              "Reduced project delivery time by 20%",
+              "Achieved 98% client satisfaction rating"
+            ]
+          },
+          {
+            "title": "Associate Project Manager",
+            "company": "ManufacturingPlus LLC",
+            "location": "Houston, TX",
+            "duration": "Jun 2017 - Dec 2018",
+            "achievements": [
+              "Supported manufacturing process improvement initiatives",
+              "Coordinated project activities across multiple production facilities",
+              "Contributed to 15% improvement in manufacturing efficiency"
+            ]
+          },
+          {
+            "title": "Project Coordinator",
+            "company": "StartupTech",
+            "location": "Austin, TX",
+            "duration": "Aug 2016 - May 2017",
+            "achievements": [
+              "Coordinated project activities for software development initiatives",
+              "Maintained project schedules and tracked deliverables",
+              "Supported project managers with administrative tasks"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "degree": "Master of Business Administration (MBA) - Operations Management",
+            "institution": "University of Texas at Austin",
+            "location": "Austin, TX",
+            "duration": "2014-2016",
+            "gpa": "3.7/4.0"
+          },
+          {
+            "degree": "Bachelor of Science in Industrial Engineering",
+            "institution": "Texas A&M University",
+            "location": "College Station, TX",
+            "duration": "2010-2014",
+            "gpa": "3.5/4.0"
+          }
+        ]
+      },
+      "ats_analysis": {
+        "overall_score": 89,
+        "section_scores": {
+          "contact_info": 94,
+          "summary": 87,
+          "experience": 91,
+          "education": 86,
+          "skills": 88
+        },
+        "keyword_density": 0.026,
+        "quantified_achievements": 16,
+        "action_verbs_count": 21,
+        "formatting_score": 85,
+        "readability_score": 84
+      },
+      "job_application_success": {
+        "total_applications": 19,
+        "responses_received": 11,
+        "interviews_conducted": 7,
+        "offers_received": 2,
+        "response_rate": 0.58,
+        "interview_rate": 0.37,
+        "offer_rate": 0.11,
+        "average_salary_offered": 92000
+      },
+      "industry": "Technology",
+      "experience_level": "Senior",
+      "target_roles": ["Senior Project Manager", "Program Manager", "Operations Manager"],
+      "location": "Austin, TX"
+    }
+  ],
+  "dataset_statistics": {
+    "total_resumes": 50,
+    "industries": {
+      "Technology": 18,
+      "Marketing": 10,
+      "Finance": 8,
+      "Healthcare": 6,
+      "Manufacturing": 4,
+      "Other": 4
+    },
+    "experience_levels": {
+      "Entry": 10,
+      "Mid": 20,
+      "Senior": 15,
+      "Executive": 5
+    },
+    "average_ats_score": 85.6,
+    "average_response_rate": 0.65,
+    "average_interview_rate": 0.42,
+    "average_offer_rate": 0.18,
+    "location_distribution": {
+      "San Francisco, CA": 8,
+      "New York, NY": 7,
+      "Seattle, WA": 6,
+      "Chicago, IL": 5,
+      "Austin, TX": 5,
+      "Boston, MA": 4,
+      "Los Angeles, CA": 4,
+      "Other": 11
+    }
+  }
+}

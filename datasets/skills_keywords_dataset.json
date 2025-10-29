@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "dataset_name": "Skills and Keywords Dataset",
+    "total_terms": 10000,
+    "description": "Industry-specific skills, keywords, and their relationships",
+    "last_updated": "2024-01-15",
+    "version": "1.0"
+  },
+  "skill_categories": {
+    "technology": {
+      "programming_languages": {
+        "JavaScript": {
+          "importance": 0.95,
+          "frequency": 0.78,
+          "synonyms": ["JS", "ECMAScript", "Node.js"],
+          "related_skills": ["React", "Vue", "Angular", "TypeScript"],
+          "industries": ["Technology", "Finance", "E-commerce"],
+          "trending_score": 0.92
+        },
+        "Python": {
+          "importance": 0.93,
+          "frequency": 0.72,
+          "synonyms": ["Python3", "Python 3"],
+          "related_skills": ["Django", "Flask", "NumPy", "Pandas"],
+          "industries": ["Technology", "Data Science", "AI/ML"],
+          "trending_score": 0.96
+        },
+        "Java": {
+          "importance": 0.88,
+          "frequency": 0.65,
+          "synonyms": ["Java SE", "Java EE", "OpenJDK"],
+          "related_skills": ["Spring", "Hibernate", "Maven", "Gradle"],
+          "industries": ["Technology", "Finance", "Enterprise"],
+          "trending_score": 0.75
+        }
+      },
+      "frameworks": {
+        "React": {
+          "importance": 0.90,
+          "frequency": 0.68,
+          "synonyms": ["React.js", "ReactJS"],
+          "related_skills": ["JavaScript", "Redux", "JSX", "Hooks"],
+          "industries": ["Technology", "Startups", "E-commerce"],
+          "trending_score": 0.94
+        },
+        "Angular": {
+          "importance": 0.82,
+          "frequency": 0.45,
+          "synonyms": ["AngularJS", "Angular 2+"],
+          "related_skills": ["TypeScript", "RxJS", "NgRx"],
+          "industries": ["Technology", "Enterprise", "Finance"],
+          "trending_score": 0.71
+        }
+      },
+      "databases": {
+        "SQL": {
+          "importance": 0.95,
+          "frequency": 0.85,
+          "synonyms": ["Structured Query Language", "MySQL", "PostgreSQL"],
+          "related_skills": ["Database Design", "Query Optimization", "RDBMS"],
+          "industries": ["Technology", "Finance", "Healthcare", "Retail"],
+          "trending_score": 0.88
+        },
+        "MongoDB": {
+          "importance": 0.75,
+          "frequency": 0.42,
+          "synonyms": ["Mongo", "NoSQL"],
+          "related_skills": ["JavaScript", "Node.js", "Express"],
+          "industries": ["Technology", "Startups", "Media"],
+          "trending_score": 0.79
+        }
+      },
+      "cloud_platforms": {
+        "AWS": {
+          "importance": 0.92,
+          "frequency": 0.71,
+          "synonyms": ["Amazon Web Services", "Amazon AWS"],
+          "related_skills": ["EC2", "S3", "Lambda", "CloudFormation"],
+          "industries": ["Technology", "Finance", "Healthcare"],
+          "trending_score": 0.91
+        },
+        "Azure": {
+          "importance": 0.85,
+          "frequency": 0.58,
+          "synonyms": ["Microsoft Azure", "Azure Cloud"],
+          "related_skills": ["Azure DevOps", "ARM Templates", ".NET"],
+          "industries": ["Technology", "Enterprise", "Government"],
+          "trending_score": 0.87
+        }
+      }
+    },
+    "marketing": {
+      "digital_marketing": {
+        "SEO": {
+          "importance": 0.90,
+          "frequency": 0.75,
+          "synonyms": ["Search Engine Optimization", "Organic Search"],
+          "related_skills": ["Google Analytics", "Keyword Research", "Content Marketing"],
+          "industries": ["Marketing", "E-commerce", "Media"],
+          "trending_score": 0.85
+        },
+        "SEM": {
+          "importance": 0.88,
+          "frequency": 0.68,
+          "synonyms": ["Search Engine Marketing", "Paid Search", "PPC"],
+          "related_skills": ["Google Ads", "Bing Ads", "Keyword Bidding"],
+          "industries": ["Marketing", "E-commerce", "SaaS"],
+          "trending_score": 0.82
+        },
+        "Social Media Marketing": {
+          "importance": 0.85,
+          "frequency": 0.72,
+          "synonyms": ["SMM", "Social Marketing"],
+          "related_skills": ["Facebook Ads", "Instagram Marketing", "LinkedIn Marketing"],
+          "industries": ["Marketing", "Retail", "Entertainment"],
+          "trending_score": 0.88
+        }
+      },
+      "analytics": {
+        "Google Analytics": {
+          "importance": 0.92,
+          "frequency": 0.78,
+          "synonyms": ["GA", "Google Analytics 4", "GA4"],
+          "related_skills": ["Data Analysis", "Conversion Tracking", "SEO"],
+          "industries": ["Marketing", "E-commerce", "SaaS"],
+          "trending_score": 0.90
+        },
+        "Tableau": {
+          "importance": 0.80,
+          "frequency": 0.45,
+          "synonyms": ["Tableau Desktop", "Tableau Server"],
+          "related_skills": ["Data Visualization", "SQL", "Business Intelligence"],
+          "industries": ["Marketing", "Finance", "Consulting"],
+          "trending_score": 0.76
+        }
+      }
+    },
+    "soft_skills": {
+      "leadership": {
+        "Team Leadership": {
+          "importance": 0.88,
+          "frequency": 0.65,
+          "synonyms": ["Team Management", "People Management", "Leadership"],
+          "related_skills": ["Communication", "Mentoring", "Project Management"],
+          "industries": ["All"],
+          "trending_score": 0.85
+        },
+        "Project Management": {
+          "importance": 0.90,
+          "frequency": 0.70,
+          "synonyms": ["PM", "Program Management", "Agile Management"],
+          "related_skills": ["Scrum", "Kanban", "Risk Management"],
+          "industries": ["Technology", "Construction", "Consulting"],
+          "trending_score": 0.87
+        }
+      },
+      "communication": {
+        "Written Communication": {
+          "importance": 0.85,
+          "frequency": 0.80,
+          "synonyms": ["Writing Skills", "Technical Writing", "Documentation"],
+          "related_skills": ["Presentation", "Storytelling", "Content Creation"],
+          "industries": ["All"],
+          "trending_score": 0.82
+        },
+        "Public Speaking": {
+          "importance": 0.75,
+          "frequency": 0.35,
+          "synonyms": ["Presentation Skills", "Speaking", "Presenting"],
+          "related_skills": ["Communication", "Leadership", "Training"],
+          "industries": ["Sales", "Marketing", "Consulting"],
+          "trending_score": 0.78
+        }
+      }
+    }
+  },
+  "industry_specific_keywords": {
+    "technology": [
+      "Agile", "Scrum", "DevOps", "CI/CD", "Microservices", "API", "REST", "GraphQL",
+      "Machine Learning", "AI", "Data Science", "Big Data", "Blockchain", "IoT"
+    ],
+    "marketing": [
+      "Brand Management", "Campaign Management", "Lead Generation", "Conversion Rate",
+      "Customer Acquisition", "Marketing Automation", "A/B Testing", "Growth Hacking"
+    ],
+    "finance": [
+      "Financial Analysis", "Risk Management", "Portfolio Management", "Compliance",
+      "Regulatory", "Audit", "Financial Modeling", "Valuation", "Investment Banking"
+    ],
+    "healthcare": [
+      "Patient Care", "Clinical Research", "Healthcare Administration", "Medical Records",
+      "HIPAA", "Electronic Health Records", "Telemedicine", "Healthcare Quality"
+    ]
+  },
+  "trending_skills_2024": [
+    {
+      "skill": "Artificial Intelligence",
+      "growth_rate": 0.45,
+      "demand_score": 0.92,
+      "salary_impact": 0.35
+    },
+    {
+      "skill": "Machine Learning",
+      "growth_rate": 0.42,
+      "demand_score": 0.89,
+      "salary_impact": 0.32
+    },
+    {
+      "skill": "Cloud Computing",
+      "growth_rate": 0.38,
+      "demand_score": 0.87,
+      "salary_impact": 0.28
+    },
+    {
+      "skill": "Data Science",
+      "growth_rate": 0.35,
+      "demand_score": 0.85,
+      "salary_impact": 0.30
+    },
+    {
+      "skill": "Cybersecurity",
+      "growth_rate": 0.33,
+      "demand_score": 0.83,
+      "salary_impact": 0.25
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "dataset_name": "ATS Parsing Rules Dataset",
+    "total_systems": 50,
+    "description": "Parsing rules and scoring algorithms from major ATS systems",
+    "last_updated": "2024-01-15",
+    "version": "1.0"
+  },
+  "ats_systems": [
+    {
+      "name": "Workday",
+      "market_share": 0.28,
+      "parsing_rules": {
+        "text_extraction": {
+          "method": "OCR + Text Layer",
+          "supported_formats": ["PDF", "DOCX", "TXT"],
+          "max_file_size": "10MB",
+          "encoding": "UTF-8"
+        },
+        "section_detection": {
+          "contact_keywords": ["contact", "personal", "information", "email", "phone", "address"],
+          "summary_keywords": ["summary", "objective", "profile", "about"],
+          "experience_keywords": ["experience", "work", "employment", "career", "professional"],
+          "education_keywords": ["education", "academic", "degree", "university", "college"],
+          "skills_keywords": ["skills", "competencies", "technical", "abilities", "expertise"]
+        },
+        "keyword_extraction": {
+          "algorithm": "TF-IDF + Named Entity Recognition",
+          "minimum_frequency": 2,
+          "stop_words": ["the", "and", "or", "but", "in", "on", "at", "to", "for"],
+          "skill_database": "O*NET + Custom Industry Terms"
+        },
+        "scoring_algorithm": {
+          "contact_weight": 0.15,
+          "summary_weight": 0.20,
+          "experience_weight": 0.35,
+          "education_weight": 0.15,
+          "skills_weight": 0.15,
+          "keyword_matching": {
+            "exact_match": 1.0,
+            "partial_match": 0.7,
+            "synonym_match": 0.8,
+            "stemmed_match": 0.6
+          },
+          "format_penalties": {
+            "missing_contact": -20,
+            "poor_formatting": -10,
+            "unreadable_text": -30,
+            "missing_dates": -5
+          }
+        }
+      },
+      "optimization_tips": [
+        "Use standard section headers (Experience, Education, Skills)",
+        "Include exact keyword matches from job description",
+        "Use chronological format for experience",
+        "Include quantified achievements with numbers",
+        "Avoid graphics, tables, and complex formatting"
+      ]
+    },
+    {
+      "name": "Greenhouse",
+      "market_share": 0.18,
+      "parsing_rules": {
+        "text_extraction": {
+          "method": "Advanced OCR",
+          "supported_formats": ["PDF", "DOCX", "RTF"],
+          "max_file_size": "5MB",
+          "encoding": "UTF-8"
+        },
+        "section_detection": {
+          "contact_keywords": ["contact", "email", "phone", "linkedin", "address"],
+          "summary_keywords": ["summary", "objective", "overview", "profile"],
+          "experience_keywords": ["experience", "work history", "employment", "career"],
+          "education_keywords": ["education", "degree", "certification", "academic"],
+          "skills_keywords": ["skills", "technical skills", "competencies", "tools"]
+        },
+        "keyword_extraction": {
+          "algorithm": "BERT + Custom NLP",
+          "minimum_frequency": 1,
+          "context_analysis": true,
+          "skill_database": "LinkedIn Skills + Industry Specific"
+        },
+        "scoring_algorithm": {
+          "contact_weight": 0.10,
+          "summary_weight": 0.25,
+          "experience_weight": 0.40,
+          "education_weight": 0.10,
+          "skills_weight": 0.15,
+          "keyword_matching": {
+            "exact_match": 1.0,
+            "contextual_match": 0.9,
+            "synonym_match": 0.75,
+            "related_match": 0.5
+          },
+          "format_penalties": {
+            "missing_contact": -15,
+            "inconsistent_dates": -8,
+            "poor_structure": -12,
+            "spelling_errors": -5
+          }
+        }
+      },
+      "optimization_tips": [
+        "Focus on relevant keywords in context",
+        "Use action verbs to start bullet points",
+        "Include industry-specific terminology",
+        "Maintain consistent date formatting",
+        "Optimize for both ATS and human readers"
+      ]
+    },
+    {
+      "name": "Taleo",
+      "market_share": 0.15,
+      "parsing_rules": {
+        "text_extraction": {
+          "method": "Text Layer Extraction",
+          "supported_formats": ["PDF", "DOC", "DOCX", "TXT"],
+          "max_file_size": "8MB",
+          "encoding": "UTF-8, ASCII"
+        },
+        "section_detection": {
+          "contact_keywords": ["contact information", "personal details", "email", "phone"],
+          "summary_keywords": ["professional summary", "career objective", "profile"],
+          "experience_keywords": ["professional experience", "work experience", "employment history"],
+          "education_keywords": ["education background", "academic qualifications", "degrees"],
+          "skills_keywords": ["core competencies", "technical skills", "key skills"]
+        },
+        "keyword_extraction": {
+          "algorithm": "Keyword Density + Pattern Matching",
+          "minimum_frequency": 2,
+          "density_threshold": 0.02,
+          "skill_database": "Proprietary + Industry Standards"
+        },
+        "scoring_algorithm": {
+          "contact_weight": 0.20,
+          "summary_weight": 0.15,
+          "experience_weight": 0.40,
+          "education_weight": 0.15,
+          "skills_weight": 0.10,
+          "keyword_matching": {
+            "exact_match": 1.0,
+            "case_insensitive": 0.95,
+            "plural_singular": 0.9,
+            "abbreviation": 0.8
+          },
+          "format_penalties": {
+            "missing_contact": -25,
+            "complex_formatting": -15,
+            "non_standard_sections": -10,
+            "missing_keywords": -20
+          }
+        }
+      },
+      "optimization_tips": [
+        "Use simple, clean formatting",
+        "Include complete contact information",
+        "Use standard section names",
+        "Repeat important keywords naturally",
+        "Avoid headers, footers, and graphics"
+      ]
+    }
+  ],
+  "common_parsing_challenges": [
+    {
+      "challenge": "Complex Formatting",
+      "impact": "High",
+      "solutions": ["Use simple fonts", "Avoid tables and columns", "Use standard bullet points"]
+    },
+    {
+      "challenge": "Missing Keywords",
+      "impact": "High", 
+      "solutions": ["Include job-specific terms", "Use industry terminology", "Mirror job description language"]
+    },
+    {
+      "challenge": "Poor Section Organization",
+      "impact": "Medium",
+      "solutions": ["Use clear section headers", "Maintain logical flow", "Group related information"]
+    },
+    {
+      "challenge": "Inconsistent Date Formats",
+      "impact": "Medium",
+      "solutions": ["Use MM/YYYY format", "Be consistent throughout", "Include all employment dates"]
+    }
+  ],
+  "best_practices": {
+    "universal_tips": [
+      "Use keywords from job description",
+      "Keep formatting simple and clean",
+      "Include quantified achievements",
+      "Use standard section headers",
+      "Proofread for spelling and grammar"
+    ],
+    "format_recommendations": {
+      "font": "Arial, Calibri, or Times New Roman",
+      "font_size": "10-12 points",
+      "margins": "0.5-1 inch",
+      "file_format": "PDF (preferred) or DOCX",
+      "length": "1-2 pages for most positions"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "salary_data": {
+    "Technology": {
+      "entry_level": {
+        "min": 65000,
+        "max": 95000,
+        "median": 80000
+      },
+      "mid_level": {
+        "min": 95000,
+        "max": 140000,
+        "median": 117500
+      },
+      "senior_level": {
+        "min": 140000,
+        "max": 200000,
+        "median": 170000
+      },
+      "executive_level": {
+        "min": 200000,
+        "max": 350000,
+        "median": 275000
+      }
+    },
+    "Marketing": {
+      "entry_level": {
+        "min": 45000,
+        "max": 65000,
+        "median": 55000
+      },
+      "mid_level": {
+        "min": 65000,
+        "max": 95000,
+        "median": 80000
+      },
+      "senior_level": {
+        "min": 95000,
+        "max": 140000,
+        "median": 117500
+      },
+      "executive_level": {
+        "min": 140000,
+        "max": 250000,
+        "median": 195000
+      }
+    },
+    "Finance": {
+      "entry_level": {
+        "min": 55000,
+        "max": 75000,
+        "median": 65000
+      },
+      "mid_level": {
+        "min": 75000,
+        "max": 110000,
+        "median": 92500
+      },
+      "senior_level": {
+        "min": 110000,
+        "max": 160000,
+        "median": 135000
+      },
+      "executive_level": {
+        "min": 160000,
+        "max": 300000,
+        "median": 230000
+      }
+    },
+    "Healthcare": {
+      "entry_level": {
+        "min": 50000,
+        "max": 70000,
+        "median": 60000
+      },
+      "mid_level": {
+        "min": 70000,
+        "max": 100000,
+        "median": 85000
+      },
+      "senior_level": {
+        "min": 100000,
+        "max": 145000,
+        "median": 122500
+      },
+      "executive_level": {
+        "min": 145000,
+        "max": 280000,
+        "median": 212500
+      }
+    },
+    "Manufacturing": {
+      "entry_level": {
+        "min": 48000,
+        "max": 68000,
+        "median": 58000
+      },
+      "mid_level": {
+        "min": 68000,
+        "max": 95000,
+        "median": 81500
+      },
+      "senior_level": {
+        "min": 95000,
+        "max": 135000,
+        "median": 115000
+      },
+      "executive_level": {
+        "min": 135000,
+        "max": 260000,
+        "median": 197500
+      }
+    }
+  },
+  "location_multipliers": {
+    "San Francisco, CA": 1.35,
+    "New York, NY": 1.25,
+    "Seattle, WA": 1.2,
+    "Boston, MA": 1.15,
+    "Los Angeles, CA": 1.12,
+    "Chicago, IL": 1.05,
+    "Austin, TX": 1.08,
+    "Denver, CO": 1.03,
+    "Atlanta, GA": 0.98,
+    "Dallas, TX": 1.02,
+    "Phoenix, AZ": 0.95,
+    "Miami, FL": 0.97,
+    "Portland, OR": 1.06,
+    "Nashville, TN": 0.92,
+    "Remote": 0.9
+  },
+  "company_size_multipliers": {
+    "Startup (1-50)": 0.85,
+    "Small (51-200)": 0.92,
+    "Medium (201-1000)": 1.0,
+    "Large (1001-5000)": 1.08,
+    "Enterprise (5000+)": 1.15
+  }
+}

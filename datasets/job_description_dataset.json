@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "dataset_name": "Job Description Dataset",
+    "total_records": 100000,
+    "description": "Job postings from major job boards with ATS system information",
+    "last_updated": "2024-01-15",
+    "version": "1.0"
+  },
+  "sample_data": [
+    {
+      "id": "job_001",
+      "title": "Senior Software Engineer",
+      "company": "Tech Innovations Inc",
+      "location": "San Francisco, CA",
+      "salary_range": "$120,000 - $180,000",
+      "job_type": "Full-time",
+      "remote_option": "Hybrid",
+      "industry": "Technology",
+      "company_size": "500-1000",
+      "ats_system": "Workday",
+      "description": "We are seeking a Senior Software Engineer to join our growing engineering team. You will be responsible for designing, developing, and maintaining scalable web applications that serve millions of users worldwide.\n\nResponsibilities:\n• Design and implement robust, scalable software solutions\n• Collaborate with cross-functional teams to define and ship new features\n• Write clean, maintainable, and well-documented code\n• Participate in code reviews and mentor junior developers\n• Optimize application performance and troubleshoot issues\n• Stay up-to-date with emerging technologies and best practices",
+      "requirements": [
+        "Bachelor's degree in Computer Science or related field",
+        "5+ years of software development experience",
+        "Strong proficiency in JavaScript, Python, or Java",
+        "Experience with React, Node.js, or similar frameworks",
+        "Knowledge of database systems (SQL and NoSQL)",
+        "Experience with cloud platforms (AWS, GCP, or Azure)",
+        "Understanding of software development lifecycle and agile methodologies",
+        "Excellent problem-solving and communication skills"
+      ],
+      "preferred_qualifications": [
+        "Master's degree in Computer Science",
+        "Experience with microservices architecture",
+        "Knowledge of containerization (Docker, Kubernetes)",
+        "Experience with CI/CD pipelines",
+        "Open source contributions"
+      ],
+      "required_skills": ["JavaScript", "Python", "React", "Node.js", "SQL", "AWS", "Git", "Agile"],
+      "nice_to_have_skills": ["Docker", "Kubernetes", "Microservices", "CI/CD", "NoSQL"],
+      "posting_date": "2024-01-10",
+      "application_deadline": "2024-02-10",
+      "applications_received": 245,
+      "interviews_conducted": 18,
+      "hire_rate": 0.073,
+      "ats_parsing_requirements": {
+        "keyword_matching": "strict",
+        "format_requirements": ["PDF", "DOCX"],
+        "max_file_size": "5MB",
+        "required_sections": ["contact", "experience", "education", "skills"],
+        "keyword_density_threshold": 0.02
+      }
+    },
+    {
+      "id": "job_002",
+      "title": "Digital Marketing Manager",
+      "company": "Growth Marketing Co",
+      "location": "New York, NY",
+      "salary_range": "$80,000 - $120,000",
+      "job_type": "Full-time",
+      "remote_option": "Remote",
+      "industry": "Marketing",
+      "company_size": "100-500",
+      "ats_system": "Greenhouse",
+      "description": "Join our dynamic marketing team as a Digital Marketing Manager. You'll lead our digital marketing efforts, drive customer acquisition, and optimize our marketing funnel to achieve aggressive growth targets.\n\nKey Responsibilities:\n• Develop and execute comprehensive digital marketing strategies\n• Manage paid advertising campaigns across Google, Facebook, and LinkedIn\n• Optimize conversion rates and improve customer acquisition costs\n• Analyze marketing performance and provide actionable insights\n• Collaborate with content, design, and product teams\n• Stay current with digital marketing trends and best practices",
+      "requirements": [
+        "Bachelor's degree in Marketing, Business, or related field",
+        "4+ years of digital marketing experience",
+        "Proven track record with paid advertising platforms",
+        "Strong analytical skills and experience with marketing analytics",
+        "Experience with marketing automation tools",
+        "Excellent written and verbal communication skills",
+        "Data-driven mindset with attention to detail"
+      ],
+      "preferred_qualifications": [
+        "MBA or advanced marketing certification",
+        "Experience in B2B SaaS marketing",
+        "Knowledge of SQL and advanced analytics",
+        "Experience with A/B testing and conversion optimization",
+        "Previous team management experience"
+      ],
+      "required_skills": ["Digital Marketing", "Google Ads", "Facebook Ads", "Google Analytics", "SEO", "SEM", "Marketing Automation"],
+      "nice_to_have_skills": ["SQL", "Tableau", "HubSpot", "Salesforce", "A/B Testing"],
+      "posting_date": "2024-01-12",
+      "application_deadline": "2024-02-12",
+      "applications_received": 189,
+      "interviews_conducted": 15,
+      "hire_rate": 0.079,
+      "ats_parsing_requirements": {
+        "keyword_matching": "moderate",
+        "format_requirements": ["PDF", "DOCX"],
+        "max_file_size": "10MB",
+        "required_sections": ["contact", "experience", "education"],
+        "keyword_density_threshold": 0.015
+      }
+    }
+  ],
+  "statistics": {
+    "industries": {
+      "Technology": 35000,
+      "Marketing": 15000,
+      "Finance": 12000,
+      "Healthcare": 10000,
+      "Education": 8000,
+      "Other": 20000
+    },
+    "ats_systems": {
+      "Workday": 25000,
+      "Greenhouse": 18000,
+      "Taleo": 15000,
+      "iCIMS": 12000,
+      "BambooHR": 8000,
+      "Other": 22000
+    },
+    "salary_ranges": {
+      "Under_50k": 15000,
+      "50k_100k": 35000,
+      "100k_150k": 30000,
+      "150k_200k": 15000,
+      "Over_200k": 5000
+    },
+    "remote_options": {
+      "On-site": 40000,
+      "Remote": 35000,
+      "Hybrid": 25000
+    }
+  }
+}

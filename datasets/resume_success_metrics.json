@@ -1,0 +1,148 @@
+{
+  "success_benchmarks": {
+    "ats_score_ranges": {
+      "excellent": {
+        "range": "90-100",
+        "response_rate": 0.78,
+        "interview_rate": 0.62,
+        "offer_rate": 0.28
+      },
+      "good": {
+        "range": "80-89",
+        "response_rate": 0.65,
+        "interview_rate": 0.48,
+        "offer_rate": 0.19
+      },
+      "average": {
+        "range": "70-79",
+        "response_rate": 0.45,
+        "interview_rate": 0.32,
+        "offer_rate": 0.12
+      },
+      "below_average": {
+        "range": "60-69",
+        "response_rate": 0.28,
+        "interview_rate": 0.18,
+        "offer_rate": 0.06
+      },
+      "poor": {
+        "range": "0-59",
+        "response_rate": 0.12,
+        "interview_rate": 0.08,
+        "offer_rate": 0.02
+      }
+    },
+    "industry_benchmarks": {
+      "Technology": {
+        "avg_ats_score": 86.2,
+        "avg_response_rate": 0.68,
+        "avg_interview_rate": 0.51,
+        "avg_offer_rate": 0.22,
+        "top_skills": ["Python", "JavaScript", "AWS", "React", "SQL"],
+        "avg_skills_count": 18,
+        "avg_quantified_achievements": 12
+      },
+      "Marketing": {
+        "avg_ats_score": 83.1,
+        "avg_response_rate": 0.61,
+        "avg_interview_rate": 0.44,
+        "avg_offer_rate": 0.18,
+        "top_skills": ["Google Analytics", "Google Ads", "HubSpot", "SEO", "Email Marketing"],
+        "avg_skills_count": 15,
+        "avg_quantified_achievements": 10
+      },
+      "Finance": {
+        "avg_ats_score": 81.7,
+        "avg_response_rate": 0.56,
+        "avg_interview_rate": 0.39,
+        "avg_offer_rate": 0.15,
+        "top_skills": ["Excel", "Financial Modeling", "SAP", "SQL", "Tableau"],
+        "avg_skills_count": 13,
+        "avg_quantified_achievements": 9
+      },
+      "Healthcare": {
+        "avg_ats_score": 79.8,
+        "avg_response_rate": 0.52,
+        "avg_interview_rate": 0.36,
+        "avg_offer_rate": 0.14,
+        "top_skills": ["EMR", "HIPAA", "Patient Care", "Medical Terminology", "Healthcare Analytics"],
+        "avg_skills_count": 12,
+        "avg_quantified_achievements": 8
+      },
+      "Manufacturing": {
+        "avg_ats_score": 78.3,
+        "avg_response_rate": 0.48,
+        "avg_interview_rate": 0.33,
+        "avg_offer_rate": 0.12,
+        "top_skills": ["Lean Manufacturing", "Six Sigma", "Quality Control", "Process Improvement", "Safety"],
+        "avg_skills_count": 11,
+        "avg_quantified_achievements": 7
+      }
+    },
+    "experience_level_benchmarks": {
+      "Entry": {
+        "avg_ats_score": 76.4,
+        "avg_response_rate": 0.38,
+        "avg_interview_rate": 0.25,
+        "avg_offer_rate": 0.08,
+        "recommended_skills_count": 10,
+        "recommended_achievements": 5
+      },
+      "Mid": {
+        "avg_ats_score": 82.8,
+        "avg_response_rate": 0.58,
+        "avg_interview_rate": 0.42,
+        "avg_offer_rate": 0.16,
+        "recommended_skills_count": 15,
+        "recommended_achievements": 8
+      },
+      "Senior": {
+        "avg_ats_score": 87.9,
+        "avg_response_rate": 0.71,
+        "avg_interview_rate": 0.56,
+        "avg_offer_rate": 0.24,
+        "recommended_skills_count": 20,
+        "recommended_achievements": 12
+      },
+      "Executive": {
+        "avg_ats_score": 91.2,
+        "avg_response_rate": 0.82,
+        "avg_interview_rate": 0.68,
+        "avg_offer_rate": 0.35,
+        "recommended_skills_count": 25,
+        "recommended_achievements": 15
+      }
+    },
+    "optimization_factors": {
+      "keyword_density": {
+        "optimal_range": "0.025-0.035",
+        "impact_on_ats_score": 15,
+        "impact_on_response_rate": 12
+      },
+      "quantified_achievements": {
+        "minimum_recommended": 5,
+        "optimal_range": "8-15",
+        "impact_on_ats_score": 20,
+        "impact_on_response_rate": 25
+      },
+      "skills_count": {
+        "minimum_recommended": 8,
+        "optimal_range": "12-20",
+        "impact_on_ats_score": 18,
+        "impact_on_response_rate": 15
+      },
+      "action_verbs": {
+        "minimum_recommended": 10,
+        "optimal_range": "15-25",
+        "impact_on_ats_score": 12,
+        "impact_on_response_rate": 8
+      },
+      "formatting_score": {
+        "minimum_recommended": 80,
+        "optimal_range": "85-95",
+        "impact_on_ats_score": 25,
+        "impact_on_response_rate": 10
+      }
+    }
+  }
+}

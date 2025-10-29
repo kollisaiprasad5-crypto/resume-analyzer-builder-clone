@@ -1,0 +1,114 @@
+skill_name,category,industry_relevance,frequency_score,ats_weight
+Python,Programming,Technology,95,0.9
+JavaScript,Programming,Technology,92,0.85
+Java,Programming,Technology,88,0.8
+SQL,Database,Technology,90,0.85
+React,Framework,Technology,85,0.75
+Node.js,Framework,Technology,82,0.7
+AWS,Cloud,Technology,87,0.8
+Docker,DevOps,Technology,78,0.7
+Kubernetes,DevOps,Technology,75,0.65
+Git,Version Control,Technology,93,0.8
+Agile,Methodology,Technology,89,0.75
+Scrum,Methodology,Technology,84,0.7
+Machine Learning,AI/ML,Technology,79,0.8
+TensorFlow,AI/ML,Technology,72,0.75
+PyTorch,AI/ML,Technology,68,0.7
+Pandas,Data Science,Technology,81,0.75
+NumPy,Data Science,Technology,76,0.7
+Scikit-learn,AI/ML,Technology,74,0.75
+Tableau,Visualization,Technology,83,0.8
+Power BI,Visualization,Technology,77,0.75
+Excel,Office,Finance,94,0.9
+Financial Modeling,Finance,Finance,91,0.95
+Budgeting,Finance,Finance,88,0.85
+Forecasting,Finance,Finance,85,0.8
+SAP,ERP,Finance,82,0.8
+QuickBooks,Accounting,Finance,79,0.75
+Bloomberg Terminal,Finance,Finance,76,0.8
+VBA,Programming,Finance,73,0.7
+Google Analytics,Analytics,Marketing,89,0.85
+Google Ads,Advertising,Marketing,87,0.9
+Facebook Ads,Advertising,Marketing,84,0.85
+HubSpot,Marketing Automation,Marketing,81,0.8
+Salesforce,CRM,Marketing,86,0.85
+SEO,Digital Marketing,Marketing,88,0.8
+SEM,Digital Marketing,Marketing,85,0.8
+Email Marketing,Marketing,Marketing,82,0.75
+Content Marketing,Marketing,Marketing,79,0.7
+Social Media Marketing,Marketing,Marketing,83,0.75
+A/B Testing,Analytics,Marketing,77,0.75
+Conversion Optimization,Marketing,Marketing,74,0.7
+Project Management,Management,All,92,0.85
+JIRA,Project Management,Technology,86,0.8
+Microsoft Project,Project Management,All,83,0.75
+Asana,Project Management,All,78,0.7
+Confluence,Documentation,Technology,75,0.65
+Slack,Communication,All,81,0.6
+Team Leadership,Leadership,All,90,0.8
+Stakeholder Management,Management,All,87,0.75
+Risk Management,Management,All,84,0.75
+Budget Management,Finance,All,85,0.8
+Communication,Soft Skills,All,95,0.7
+Problem Solving,Soft Skills,All,93,0.75
+Critical Thinking,Soft Skills,All,89,0.7
+Time Management,Soft Skills,All,86,0.65
+Attention to Detail,Soft Skills,All,88,0.7
+Analytical Skills,Soft Skills,All,91,0.75
+Collaboration,Soft Skills,All,87,0.7
+Adaptability,Soft Skills,All,84,0.65
+Customer Service,Soft Skills,All,82,0.7
+Presentation Skills,Soft Skills,All,85,0.7
+R,Programming,Technology,76,0.75
+Scala,Programming,Technology,65,0.7
+Go,Programming,Technology,68,0.7
+TypeScript,Programming,Technology,79,0.75
+C++,Programming,Technology,71,0.75
+Angular,Framework,Technology,77,0.7
+Vue.js,Framework,Technology,73,0.65
+Django,Framework,Technology,69,0.7
+Spring Boot,Framework,Technology,74,0.75
+Express,Framework,Technology,71,0.7
+PostgreSQL,Database,Technology,78,0.8
+MongoDB,Database,Technology,75,0.75
+Redis,Database,Technology,72,0.7
+MySQL,Database,Technology,81,0.8
+Cassandra,Database,Technology,64,0.7
+Snowflake,Database,Technology,67,0.75
+Elasticsearch,Search,Technology,69,0.7
+Kafka,Streaming,Technology,66,0.75
+Spark,Big Data,Technology,71,0.8
+Hadoop,Big Data,Technology,68,0.75
+Airflow,Workflow,Technology,63,0.7
+MLflow,ML Ops,Technology,58,0.7
+Jenkins,CI/CD,Technology,74,0.75
+Terraform,Infrastructure,Technology,67,0.75
+Ansible,Configuration,Technology,62,0.7
+Monitoring,Operations,Technology,76,0.7
+System Design,Architecture,Technology,82,0.85
+Microservices,Architecture,Technology,79,0.8
+REST APIs,API,Technology,85,0.8
+GraphQL,API,Technology,71,0.75
+CI/CD,DevOps,Technology,83,0.8
+DevOps,Operations,Technology,86,0.8
+Cloud Computing,Infrastructure,Technology,88,0.85
+GCP,Cloud,Technology,73,0.75
+Azure,Cloud,Technology,76,0.8
+Statistics,Mathematics,Technology,84,0.8
+Data Analysis,Analytics,All,89,0.8
+Data Visualization,Analytics,All,85,0.75
+Business Intelligence,Analytics,All,82,0.8
+ETL,Data Engineering,Technology,77,0.8
+Data Warehousing,Data Engineering,Technology,74,0.8
+NLP,AI/ML,Technology,69,0.8
+Computer Vision,AI/ML,Technology,66,0.8
+Deep Learning,AI/ML,Technology,73,0.85
+Neural Networks,AI/ML,Technology,71,0.8
+Time Series Analysis,Analytics,Technology,68,0.8
+Regression Analysis,Statistics,Technology,72,0.75
+Classification,AI/ML,Technology,69,0.75
+Clustering,AI/ML,Technology,65,0.7
+Feature Engineering,AI/ML,Technology,67,0.75
+Model Deployment,ML Ops,Technology,64,0.8
+Cross-validation,ML,Technology,61,0.7
+Hyperparameter Tuning,ML,Technology,58,0.7
